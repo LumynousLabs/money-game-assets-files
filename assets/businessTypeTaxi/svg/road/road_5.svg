@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Up+Left: L-turn, grass in bottom-right -->
+  <!-- Sidewalk: up arm (extends down to y=52, overlaps the bend) -->
+  <rect x="12" y="0" width="40" height="52" fill="#c0c0c0"/>
+  <!-- Sidewalk: left arm (extends right to x=52, overlaps the bend) -->
+  <rect x="0" y="12" width="52" height="40" fill="#c0c0c0"/>
+  <!-- Road: up arm (extends down to y=48 to overlap left-arm road) -->
+  <rect x="16" y="0" width="32" height="48" fill="#4a4a4a"/>
+  <!-- Road: left arm (extends right to x=48 to overlap up-arm road) -->
+  <rect x="0" y="16" width="48" height="32" fill="#4a4a4a"/>
+  <!-- Center lane dashes: up arm (stop at bend boundary y=16) -->
+  <rect x="31" y="2" width="2" height="5" rx="0.5" fill="#E5E5E5"/>
+  <rect x="31" y="11" width="2" height="5" rx="0.5" fill="#E5E5E5"/>
+  <!-- Center lane dashes: left arm (stop at bend boundary x=16) -->
+  <rect x="2" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+  <rect x="11" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+</svg>

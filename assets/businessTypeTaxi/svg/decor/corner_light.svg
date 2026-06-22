@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <radialGradient id="cl_glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#fff8b8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffe680" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ffcc40" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cl_bulb" cx="38%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#fff4a8"/>
+      <stop offset="100%" stop-color="#f0c860"/>
+    </radialGradient>
+    <linearGradient id="cl_post" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#606870"/>
+      <stop offset="50%" stop-color="#707880"/>
+      <stop offset="100%" stop-color="#505860"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer warm glow halo -->
+  <circle cx="16" cy="13" r="13" fill="url(#cl_glow)"/>
+  <!-- Base disc shadow (muted) -->
+  <ellipse cx="16" cy="28" rx="6" ry="1.5" fill="#505860" opacity="0.6"/>
+  <!-- Base disc (lighter to match streetlight palette) -->
+  <ellipse cx="16" cy="27.5" rx="5" ry="1.4" fill="#606870"/>
+  <!-- Post -->
+  <rect x="14.5" y="18" width="3" height="10" fill="url(#cl_post)"/>
+  <!-- Lamp bulb (no thick dark socket — keeps the soft outline of other decor) -->
+  <circle cx="16" cy="13" r="5.4" fill="url(#cl_bulb)"/>
+  <!-- Glass highlight -->
+  <ellipse cx="14" cy="11" rx="1.6" ry="2.2" fill="#ffffff" opacity="0.65"/>
+</svg>

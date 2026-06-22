@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80">
+  <defs>
+    <linearGradient id="eggGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9e7"/>
+      <stop offset="50%" stop-color="#fdebd0"/>
+      <stop offset="100%" stop-color="#f5cba7"/>
+    </linearGradient>
+    <linearGradient id="eggHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Egg body -->
+  <ellipse cx="32" cy="45" rx="28" ry="33" fill="url(#eggGradient)" stroke="#d5a867" stroke-width="1.5"/>
+  <!-- Highlight -->
+  <ellipse cx="22" cy="35" rx="10" ry="16" fill="url(#eggHighlight)" transform="rotate(-15 22 35)"/>
+</svg>

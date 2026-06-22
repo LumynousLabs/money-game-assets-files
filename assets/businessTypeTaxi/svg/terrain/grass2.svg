@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="g2p1" cx="75%" cy="25%" r="40%">
+      <stop offset="0%" stop-color="#6a9f5a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5a8f4a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2p2" cx="25%" cy="70%" r="35%">
+      <stop offset="0%" stop-color="#4a7d3a" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#5a8f4a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Base -->
+  <rect width="64" height="64" fill="#5a8f4a"/>
+  <!-- Color variation -->
+  <rect width="64" height="64" fill="url(#g2p1)"/>
+  <rect width="64" height="64" fill="url(#g2p2)"/>
+  <circle cx="15" cy="20" r="10" fill="#63974f" opacity="0.25"/>
+  <circle cx="52" cy="45" r="14" fill="#4f8340" opacity="0.2"/>
+  <!-- Bare dirt patch -->
+  <ellipse cx="45" cy="22" rx="5" ry="3.5" fill="#8B7355" opacity="0.25"/>
+  <ellipse cx="45.5" cy="22.3" rx="3.5" ry="2" fill="#9c845e" opacity="0.15"/>
+  <!-- Clover patch (3 tiny circles forming clovers) -->
+  <g fill="#3d8030" opacity="0.5">
+    <circle cx="24" cy="38" r="1.3"/>
+    <circle cx="22.5" cy="39.5" r="1.3"/>
+    <circle cx="25.5" cy="39.5" r="1.3"/>
+    <line x1="24" y1="39.5" x2="24" y2="42" stroke="#3d8030" stroke-width="0.6"/>
+  </g>
+  <g fill="#3d8030" opacity="0.4">
+    <circle cx="27" cy="41" r="1"/>
+    <circle cx="25.8" cy="42.2" r="1"/>
+    <circle cx="28.2" cy="42.2" r="1"/>
+    <line x1="27" y1="42.2" x2="27" y2="44" stroke="#3d8030" stroke-width="0.5"/>
+  </g>
+  <!-- Grass blade tufts -->
+  <g stroke="#4a7d3a" stroke-width="0.8" stroke-linecap="round" fill="none" opacity="0.5">
+    <line x1="55" y1="10" x2="54" y2="5.5"/>
+    <line x1="57" y1="10" x2="58" y2="6"/>
+    <line x1="56" y1="9.5" x2="56" y2="4.5"/>
+  </g>
+  <g stroke="#4e8240" stroke-width="0.7" stroke-linecap="round" fill="none" opacity="0.45">
+    <line x1="10" y1="42" x2="9" y2="38"/>
+    <line x1="12" y1="41.5" x2="12.5" y2="37.5"/>
+  </g>
+  <g stroke="#4a7d3a" stroke-width="0.8" stroke-linecap="round" fill="none" opacity="0.4">
+    <line x1="38" y1="54" x2="37" y2="49.5"/>
+    <line x1="40" y1="53" x2="40.5" y2="48.5"/>
+    <line x1="39" y1="54" x2="39" y2="49"/>
+  </g>
+  <g stroke="#4e8240" stroke-width="0.7" stroke-linecap="round" fill="none" opacity="0.35">
+    <line x1="5" y1="14" x2="4" y2="10"/>
+    <line x1="7" y1="13" x2="7" y2="9"/>
+  </g>
+  <!-- Shadows under tufts -->
+  <ellipse cx="56" cy="10.5" rx="3" ry="1" fill="#3d6e32" opacity="0.18"/>
+  <ellipse cx="39" cy="54.5" rx="3" ry="1" fill="#3d6e32" opacity="0.15"/>
+  <!-- Wildflower dots (different positions than grass.svg) -->
+  <circle cx="50" cy="56" r="0.8" fill="#f5e663" opacity="0.7"/>
+  <circle cx="8" cy="26" r="0.7" fill="#f0a0b0" opacity="0.6"/>
+  <circle cx="32" cy="8" r="0.7" fill="#ffffff" opacity="0.55"/>
+  <circle cx="60" cy="34" r="0.6" fill="#f5e663" opacity="0.6"/>
+  <circle cx="18" cy="58" r="0.8" fill="#ffffff" opacity="0.5"/>
+  <!-- Small pebbles -->
+  <ellipse cx="14" cy="52" rx="1.5" ry="1" fill="#7a7a6a" opacity="0.3"/>
+  <circle cx="58" cy="48" r="1" fill="#8a8a7a" opacity="0.2"/>
+  <!-- Light highlight -->
+  <circle cx="48" cy="12" r="7" fill="#6ba05a" opacity="0.12"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Left+Right: horizontal straight -->
+  <!-- Sidewalk (40 wide) -->
+  <rect x="0" y="12" width="64" height="40" fill="#c0c0c0"/>
+  <!-- Road surface (32 wide) -->
+  <rect x="0" y="16" width="64" height="32" fill="#4a4a4a"/>
+  <!-- Center lane dashes -->
+  <rect x="4" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+  <rect x="13" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+  <rect x="22" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+  <rect x="31" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+  <rect x="40" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+  <rect x="49" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+  <rect x="58" y="31" width="5" height="2" rx="0.5" fill="#E5E5E5"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- Base plate -->
+  <ellipse cx="8" cy="15" rx="2.5" ry="0.8" fill="#505860" opacity="0.6"/>
+  <!-- Post -->
+  <rect x="7.2" y="4.5" width="1.6" height="10.5" rx="0.3" fill="#606870"/>
+  <!-- Post highlight -->
+  <rect x="7.5" y="5" width="0.5" height="9" fill="#708090" opacity="0.3"/>
+  <!-- Curved arm -->
+  <path d="M8 4.5 Q8 2.5 6 2" stroke="#606870" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <path d="M8 4.5 Q8 2.5 10 2" stroke="#606870" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- Lamp housing -->
+  <rect x="4.5" y="1.2" width="7" height="2" rx="0.8" fill="#707880"/>
+  <rect x="4.5" y="1.2" width="7" height="0.6" rx="0.3" fill="#808890" opacity="0.4"/>
+  <!-- Light bulb -->
+  <rect x="5.5" y="2.5" width="5" height="0.8" rx="0.4" fill="#f0e060" opacity="0.8"/>
+  <!-- Light glow -->
+  <circle cx="8" cy="3" r="5" fill="#f0e060" opacity="0.1"/>
+  <circle cx="8" cy="3" r="3" fill="#f0e060" opacity="0.08"/>
+</svg>

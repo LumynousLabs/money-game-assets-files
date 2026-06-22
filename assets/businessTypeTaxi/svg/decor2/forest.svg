@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 72 72">
+  <defs>
+    <!-- Greens matched to tree_small.svg's medium-warm range so the forest reads
+         the same brightness as a single small tree at distance. The original
+         #1a5c1a-bottom gradients made forest noticeably darker than other decor. -->
+    <linearGradient id="fr_pine1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a9e4a"/>
+      <stop offset="100%" stop-color="#3a8d3a"/>
+    </linearGradient>
+    <linearGradient id="fr_pine2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5aad55"/>
+      <stop offset="100%" stop-color="#4a9e4a"/>
+    </linearGradient>
+    <!-- Trunk = tree_small / tree_pine palette. Log + pine cones share this gradient
+         so all browns in the forest are the same family. -->
+    <linearGradient id="fr_trunk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5a3a1a"/>
+      <stop offset="40%" stop-color="#7a5030"/>
+      <stop offset="100%" stop-color="#4a2a10"/>
+    </linearGradient>
+    <radialGradient id="fr_mushroom" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#d44a2a"/>
+      <stop offset="80%" stop-color="#a03020"/>
+      <stop offset="100%" stop-color="#802018"/>
+    </radialGradient>
+    <radialGradient id="fr_mushroom2" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#e8c870"/>
+      <stop offset="80%" stop-color="#c4a44a"/>
+      <stop offset="100%" stop-color="#a08830"/>
+    </radialGradient>
+    <filter id="fr_shadow">
+      <feDropShadow dx="0.5" dy="1" stdDeviation="0.8" flood-opacity="0.25"/>
+    </filter>
+    <filter id="fr_treeShadow">
+      <feDropShadow dx="1" dy="1.5" stdDeviation="1.2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Tree shadows on ground (green-tinted, blends with grass) -->
+  <ellipse cx="14" cy="54" rx="7" ry="2" fill="#3a6a2a" opacity="0.3"/>
+  <ellipse cx="44" cy="52" rx="8" ry="2" fill="#3a6a2a" opacity="0.25"/>
+  <ellipse cx="30" cy="56" rx="6" ry="1.5" fill="#3a6a2a" opacity="0.2"/>
+  <ellipse cx="54" cy="50" rx="5" ry="1.5" fill="#3a6a2a" opacity="0.2"/>
+  <!-- Undergrowth bushes -->
+  <ellipse cx="6" cy="54" rx="5" ry="3" fill="#3a7a2a" opacity="0.6"/>
+  <ellipse cx="36" cy="56" rx="4" ry="2.5" fill="#4a8a3a" opacity="0.5"/>
+  <ellipse cx="56" cy="54" rx="4.5" ry="2.8" fill="#3a7a2a" opacity="0.55"/>
+  <ellipse cx="22" cy="58" rx="3.5" ry="2" fill="#4a8a3a" opacity="0.45"/>
+  <!-- Fallen log (uses trunk gradient — same brown family as tree trunks) -->
+  <g filter="url(#fr_shadow)">
+    <rect x="24" y="50" width="16" height="3" rx="1.5" fill="url(#fr_trunk)"/>
+    <ellipse cx="24" cy="51.5" rx="1.5" ry="1.5" fill="#5a3a1a"/>
+    <ellipse cx="24" cy="51.5" rx="1" ry="1" fill="#7a5030" opacity="0.5"/>
+    <ellipse cx="40" cy="51.5" rx="1.5" ry="1.5" fill="#4a2a10"/>
+    <line x1="27" y1="50.2" x2="27" y2="52.8" stroke="#4a2a10" stroke-width="0.3" opacity="0.4"/>
+    <line x1="30" y1="50.2" x2="30" y2="52.8" stroke="#4a2a10" stroke-width="0.3" opacity="0.35"/>
+    <line x1="33" y1="50.2" x2="33" y2="52.8" stroke="#4a2a10" stroke-width="0.3" opacity="0.4"/>
+    <line x1="36" y1="50.2" x2="36" y2="52.8" stroke="#4a2a10" stroke-width="0.3" opacity="0.3"/>
+    <ellipse cx="29" cy="50.3" rx="2" ry="0.5" fill="#5a9a3a" opacity="0.5"/>
+  </g>
+  <!-- Pine cones (use trunk-family browns, no separate yellow-tan) -->
+  <ellipse cx="20" cy="57" rx="0.8" ry="1.2" fill="#5a3a1a" opacity="0.7"/>
+  <ellipse cx="38" cy="59" rx="0.7" ry="1.1" fill="#4a2a10" opacity="0.65"/>
+  <ellipse cx="50" cy="58" rx="0.8" ry="1.2" fill="#5a3a1a" opacity="0.6"/>
+  <ellipse cx="12" cy="60" rx="0.7" ry="1" fill="#4a2a10" opacity="0.55"/>
+  <!-- Tree 1 - tall back left -->
+  <g filter="url(#fr_treeShadow)">
+    <rect x="11" y="24" width="4" height="20" rx="0.5" fill="url(#fr_trunk)"/>
+    <line x1="12" y1="26" x2="12" y2="30" stroke="#4a2a10" stroke-width="0.4" opacity="0.4"/>
+    <line x1="14" y1="32" x2="14" y2="38" stroke="#4a2a10" stroke-width="0.3" opacity="0.35"/>
+    <polygon points="13,8 4,24 22,24" fill="url(#fr_pine1)"/>
+    <polygon points="13,14 5,28 21,28" fill="url(#fr_pine2)"/>
+    <polygon points="13,20 7,32 19,32" fill="url(#fr_pine1)"/>
+    <line x1="8" y1="20" x2="13" y2="14" stroke="#5aad55" stroke-width="0.5" opacity="0.3"/>
+    <line x1="13" y1="8" x2="17" y2="16" stroke="#6ebe6e" stroke-width="0.4" opacity="0.25"/>
+  </g>
+  <!-- Tree 2 - tallest back right -->
+  <g filter="url(#fr_treeShadow)">
+    <rect x="43" y="20" width="4.5" height="22" rx="0.5" fill="url(#fr_trunk)"/>
+    <line x1="44.5" y1="22" x2="44.5" y2="28" stroke="#4a2a10" stroke-width="0.4" opacity="0.4"/>
+    <line x1="46.5" y1="30" x2="46.5" y2="36" stroke="#4a2a10" stroke-width="0.3" opacity="0.35"/>
+    <polygon points="45.2,4 34,22 56.5,22" fill="url(#fr_pine1)"/>
+    <polygon points="45.2,10 35,26 55.5,26" fill="url(#fr_pine2)"/>
+    <polygon points="45.2,17 37,30 53.5,30" fill="url(#fr_pine1)"/>
+    <line x1="39" y1="18" x2="45" y2="10" stroke="#5aad55" stroke-width="0.5" opacity="0.3"/>
+  </g>
+  <!-- Tree 3 - medium center -->
+  <g filter="url(#fr_treeShadow)">
+    <rect x="27" y="28" width="3.5" height="18" rx="0.5" fill="url(#fr_trunk)"/>
+    <line x1="28.5" y1="30" x2="28.5" y2="34" stroke="#4a2a10" stroke-width="0.3" opacity="0.35"/>
+    <polygon points="28.8,14 20,30 37.5,30" fill="url(#fr_pine1)"/>
+    <polygon points="28.8,20 21,34 36.5,34" fill="url(#fr_pine2)"/>
+    <polygon points="28.8,26 23,37 34.5,37" fill="url(#fr_pine1)"/>
+    <line x1="24" y1="26" x2="29" y2="20" stroke="#6ebe6e" stroke-width="0.4" opacity="0.25"/>
+  </g>
+  <!-- Tree 4 - small front left -->
+  <g filter="url(#fr_treeShadow)">
+    <rect x="3" y="36" width="3" height="14" rx="0.4" fill="url(#fr_trunk)"/>
+    <polygon points="4.5,24 -1,36 10,36" fill="url(#fr_pine2)"/>
+    <polygon points="4.5,28 0,40 9,40" fill="url(#fr_pine1)"/>
+  </g>
+  <!-- Tree 5 - small front right -->
+  <g filter="url(#fr_treeShadow)">
+    <rect x="54" y="34" width="3" height="12" rx="0.4" fill="url(#fr_trunk)"/>
+    <polygon points="55.5,22 49,34 62,34" fill="url(#fr_pine1)"/>
+    <polygon points="55.5,27 50,38 61,38" fill="url(#fr_pine2)"/>
+  </g>
+  <!-- Mushroom cluster near fallen log -->
+  <g filter="url(#fr_shadow)">
+    <!-- Mushroom 1 - red cap -->
+    <rect x="42" y="47" width="0.8" height="3" rx="0.2" fill="#e8dcc0"/>
+    <ellipse cx="42.4" cy="47" rx="2" ry="1.2" fill="url(#fr_mushroom)"/>
+    <circle cx="41.5" cy="46.6" r="0.3" fill="#fff" opacity="0.7"/>
+    <circle cx="43" cy="46.5" r="0.25" fill="#fff" opacity="0.6"/>
+    <circle cx="42.2" cy="47.2" r="0.2" fill="#fff" opacity="0.5"/>
+    <!-- Mushroom 2 - yellow/tan -->
+    <rect x="44.5" y="48" width="0.6" height="2.5" rx="0.2" fill="#e8dcc0"/>
+    <ellipse cx="44.8" cy="48" rx="1.5" ry="1" fill="url(#fr_mushroom2)"/>
+    <!-- Mushroom 3 - small red -->
+    <rect x="40" y="49" width="0.5" height="1.8" rx="0.15" fill="#e8dcc0"/>
+    <ellipse cx="40.2" cy="49" rx="1.1" ry="0.7" fill="url(#fr_mushroom)"/>
+    <circle cx="39.8" cy="48.8" r="0.2" fill="#fff" opacity="0.6"/>
+  </g>
+  <!-- Dappled light on forest floor (subtle, green-tinted) -->
+  <ellipse cx="20" cy="48" rx="2" ry="1" fill="#7ab06a" opacity="0.25"/>
+  <ellipse cx="34" cy="46" rx="1.5" ry="0.8" fill="#7ab06a" opacity="0.2"/>
+  <ellipse cx="50" cy="48" rx="1.8" ry="0.9" fill="#7ab06a" opacity="0.2"/>
+  <ellipse cx="10" cy="46" rx="1.2" ry="0.6" fill="#7ab06a" opacity="0.18"/>
+  <!-- Small fern detail -->
+  <path d="M8 56 Q6 53 7 50" stroke="#4a8a3a" stroke-width="0.5" fill="none" opacity="0.5"/>
+  <path d="M8 56 Q10 53 9 50" stroke="#4a8a3a" stroke-width="0.5" fill="none" opacity="0.5"/>
+  <path d="M8 56 Q8 53 8 50" stroke="#3a7a2a" stroke-width="0.4" fill="none" opacity="0.4"/>
+  <!-- Bottom grass fringe -->
+  <path d="M0 62 Q4 60 8 62 Q12 60 16 62 Q20 60 24 62 Q28 60 32 62 Q36 60 40 62 Q44 60 48 62 Q52 60 56 62 Q60 60 64 62" stroke="#4d7f3f" stroke-width="0.5" fill="none" opacity="0.4"/>
+</svg>

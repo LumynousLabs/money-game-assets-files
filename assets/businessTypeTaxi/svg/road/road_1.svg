@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Up only: dead end going up -->
+  <!-- Sidewalk (40 wide) -->
+  <rect x="12" y="0" width="40" height="48" fill="#c0c0c0"/>
+  <!-- Road surface (32 wide) -->
+  <rect x="16" y="0" width="32" height="44" fill="#4a4a4a"/>
+  <!-- Rounded bottom end -->
+  <rect x="16" y="39" width="32" height="5" rx="2.5" fill="#4a4a4a"/>
+</svg>

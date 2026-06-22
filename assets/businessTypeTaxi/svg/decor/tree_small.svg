@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <radialGradient id="dt_canopy" cx="45%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#5aad55"/>
+      <stop offset="50%" stop-color="#3a8d3a"/>
+      <stop offset="100%" stop-color="#1a5c1a"/>
+    </radialGradient>
+    <linearGradient id="dt_trunk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5a3a1a"/>
+      <stop offset="40%" stop-color="#7a5030"/>
+      <stop offset="100%" stop-color="#4a2a10"/>
+    </linearGradient>
+    <radialGradient id="dt_shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a3a1a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1a3a1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Ground shadow -->
+  <ellipse cx="16" cy="29" rx="10" ry="3" fill="url(#dt_shadow)"/>
+  <!-- Trunk -->
+  <rect x="14" y="18" width="4" height="10" rx="1" fill="url(#dt_trunk)"/>
+  <!-- Bark lines -->
+  <line x1="15.5" y1="20" x2="15.5" y2="24" stroke="#4a2a10" stroke-width="0.4" opacity="0.4"/>
+  <line x1="17" y1="22" x2="17" y2="26" stroke="#4a2a10" stroke-width="0.3" opacity="0.3"/>
+  <!-- Main canopy -->
+  <circle cx="16" cy="11" r="10" fill="url(#dt_canopy)"/>
+  <!-- Sub-canopy lobes -->
+  <circle cx="10" cy="15" r="6" fill="#3a8d3a" opacity="0.7"/>
+  <circle cx="22" cy="15" r="6" fill="#3a8d3a" opacity="0.7"/>
+  <circle cx="16" cy="7" r="6" fill="#5aad55" opacity="0.5"/>
+  <!-- Light dapple highlights -->
+  <circle cx="12" cy="10" r="2.5" fill="#6ebe6e" opacity="0.3"/>
+  <circle cx="20" cy="9" r="2" fill="#7ece7e" opacity="0.25"/>
+  <circle cx="16" cy="5" r="1.5" fill="#8ede8e" opacity="0.2"/>
+  <!-- Depth shadow on trunk junction -->
+  <ellipse cx="16" cy="18" rx="5" ry="1.5" fill="#1a3a1a" opacity="0.2"/>
+</svg>
